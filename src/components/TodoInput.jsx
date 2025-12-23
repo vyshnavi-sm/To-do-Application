@@ -6,10 +6,13 @@ function TodoInput({addTodo,editTodo}){
 
 
     useEffect(()=>{
-        if(editTodo){
+      const edit = async()=>{
+            if(editTodo){
             setText(editTodo.text);
         }
-
+        }
+        
+        edit()
     },[editTodo])
 
     const handleSubmit =(e)=>{
